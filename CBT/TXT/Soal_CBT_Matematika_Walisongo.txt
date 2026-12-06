@@ -1,0 +1,242 @@
+1. Perpustakaan Kota mencatat jumlah buku yang dipinjam selama satu tahun sebanyak 358.724 eksemplar.
+Nilai angka 5 pada bilangan tersebut adalah …
+A. 5.000
+B. 50.000
+C. 500.000
+D. 500
+Kunci: B
+
+2. Pada papan pengumuman pasar murah tertulis: “Panitia membagikan dua ratus empat puluh lima ribu tiga ratus dua belas lembar kupon belanja.”
+Lambang bilangan dari banyak kupon tersebut adalah …
+A. 245.312
+B. 254.312
+C. 245.132
+D. 2.045.312
+Kunci: A
+
+3. Sekolah Dina memiliki koleksi buku bacaan sebanyak 407.205 eksemplar yang tersimpan di gudang pusat literasi daerah.
+Penguraian bilangan 407.205 berdasarkan nilai tempat yang benar adalah …
+A. 400.000 + 70.000 + 200 + 5
+B. 400.000 + 7.000 + 20 + 5
+C. 400.000 + 7.000 + 200 + 5
+D. 40.000 + 7.000 + 200 + 5
+Kunci: C
+
+4. Data jumlah penduduk empat desa di Kecamatan Sukamaju adalah sebagai berikut.
+Desa Mawar : 125.480 jiwa
+Desa Melati : 125.084 jiwa
+Desa Anggrek : 124.850 jiwa
+Desa Kenanga : 125.840 jiwa
+Urutan desa dari jumlah penduduk paling sedikit ke paling banyak adalah …
+A. Melati – Anggrek – Mawar – Kenanga
+B. Anggrek – Mawar – Melati – Kenanga
+C. Kenanga – Mawar – Melati – Anggrek
+D. Anggrek – Melati – Mawar – Kenanga
+Kunci: D
+
+5. Empat orang siswa mengerjakan tugas kelompok dengan waktu yang berbeda: Ana 3/4 jam, Beni 1/2 jam, Cinta 5/12 jam, dan Dodi 2/3 jam.
+Urutan waktu pengerjaan dari yang paling singkat ke yang paling lama adalah …
+A. 1/2, 5/12, 2/3, 3/4
+B. 5/12, 1/2, 2/3, 3/4
+C. 5/12, 1/2, 3/4, 2/3
+D. 3/4, 2/3, 1/2, 5/12
+Kunci: B
+
+6. Ibu Wati menuliskan perhitungan belanja bulanan di buku catatannya:
+3.500 + 24 × 150 − 1.200 ÷ 4
+Hasil perhitungan tersebut adalah …
+A. 7.100
+B. 5.900
+C. 6.800
+D. 1.475
+Kunci: C
+
+7. Pak Dedi mengukur tinggi tiga tanaman di kebunnya. Tinggi tanaman cabai 3/4 meter, tinggi tanaman tomat 0,7 meter, dan tinggi tanaman terong 0,85 meter.
+Urutan tanaman dari yang paling tinggi ke yang paling rendah adalah …
+A. cabai, terong, tomat
+B. tomat, cabai, terong
+C. terong, tomat, cabai
+D. terong, cabai, tomat
+Kunci: D
+
+8. Bu Sari membawa uang Rp200.000 ke toko alat tulis. Ia membeli 8 buku tulis seharga Rp7.500 per buah dan 5 kotak pensil warna seharga Rp18.500 per kotak. Karena membeli banyak, kasir memberi potongan harga Rp10.000 dari total belanja.
+Uang kembalian yang diterima Bu Sari adalah …
+A. Rp57.500
+B. Rp47.500
+C. Rp52.500
+D. Rp67.500
+Kunci: A
+
+9. Dina berenang setiap 6 hari sekali, sedangkan Rani berenang setiap 8 hari sekali. Pada hari Sabtu minggu ini, keduanya berenang bersama di kolam renang kota.
+Mereka akan berenang bersama lagi pada hari …
+A. Senin
+B. Selasa
+C. Rabu
+D. Kamis
+Kunci: B
+
+10. Sebuah tangki air di sekolah berisi 3/4 bagian air. Pada pagi hari, 1/3 bagian digunakan untuk menyiram taman, dan pada sore hari 1/6 bagian digunakan untuk membersihkan kelas.
+Sisa air di dalam tangki sekarang adalah … bagian.
+A. 1/3
+B. 5/12
+C. 1/4
+D. 1/2
+Kunci: C
+
+11. Dalam permainan kartu bilangan, Ani memegang kartu bertuliskan kalimat matematika berikut.
+n + 125 = 340
+Nilai n yang membuat kalimat matematika tersebut benar adalah …
+A. 225
+B. 465
+C. 205
+D. 215
+Kunci: D
+
+12. Lia menuliskan kalimat matematika di papan tulis:
+25 + 17 = 17 + 25
+Sifat operasi hitung yang digunakan Lia adalah sifat …
+A. komutatif (pertukaran)
+B. asosiatif (pengelompokan)
+C. distributif (penyebaran)
+D. identitas
+Kunci: A
+
+13. Kakak memberi teka-teki kepada Budi: “Aku memikirkan sebuah bilangan. Jika bilangan itu dikalikan 4, lalu hasilnya dikurangi 10, maka hasilnya 54.”
+Bilangan yang dipikirkan kakak adalah …
+A. 11
+B. 14
+C. 16
+D. 20
+Kunci: C
+
+14. Pak Rudi ingin menghitung 25 × 104 dengan cepat tanpa kalkulator. Ia memecah 104 menjadi 100 + 4.
+Cara menghitung yang benar menggunakan sifat distributif adalah …
+A. 25 × 100 + 4 = 2.504
+B. 25 × (100 + 4) = 2.500 + 100 = 2.600
+C. 25 × (100 − 4) = 2.400
+D. (25 × 100) + (100 × 4) = 2.900
+Kunci: B
+
+15. Dito menabung setiap minggu dengan pola tertentu. Tabungannya pada minggu pertama sampai keempat berturut-turut adalah Rp5.000, Rp8.000, Rp11.000, dan Rp14.000.
+Jika pola tersebut berlanjut, tabungan Dito pada minggu kelima adalah …
+A. Rp16.000
+B. Rp18.000
+C. Rp19.000
+D. Rp17.000
+Kunci: D
+
+16. Seorang pengrajin melipat selembar kertas berulang kali. Banyak bagian kertas setelah lipatan ke-1 sampai ke-5 adalah:
+3, 6, 12, 24, 48
+Aturan pola bilangan tersebut adalah …
+A. ditambah 3
+B. dikalikan 2
+C. ditambah 6
+D. dikalikan 3
+Kunci: B
+
+17. Tabel berikut menunjukkan hubungan antara banyak pensil yang dibeli dan harga yang harus dibayar di Koperasi Sekolah.
+Banyak pensil (buah): 2, 4, 6
+Harga (rupiah): 3.000, 6.000, 9.000
+Jika Raka membawa uang Rp27.000, banyak pensil yang dapat ia beli adalah … buah.
+A. 18
+B. 16
+C. 20
+D. 24
+Kunci: A
+
+18. Dewi menyusun batang korek api membentuk persegi-persegi yang berjajar ke samping. Banyak batang korek api yang diperlukan adalah sebagai berikut.
+Banyak persegi: 1, 2, 3, 4
+Banyak batang korek api: 4, 7, 10, 13
+Banyak batang korek api yang diperlukan untuk membentuk 10 persegi adalah …
+A. 34
+B. 40
+C. 31
+D. 28
+Kunci: C
+
+19. Bu Tini membeli 4 kotak donat yang masing-masing berisi sama banyak. Ia menambah 4 donat lagi dari toko lain. Seluruh donat kemudian dibagikan merata kepada 9 anak, dan setiap anak mendapat 4 donat.
+Jika banyak donat dalam satu kotak dimisalkan n, kalimat matematika dan nilai n yang tepat adalah …
+A. 4 × n = 9 × 4; n = 9
+B. (4 × n) − 4 = 9 × 4; n = 10
+C. n + 4 = 9 × 4; n = 32
+D. (4 × n) + 4 = 9 × 4; n = 8
+Kunci: D
+
+20. Andi, Budi, dan Cici mengumpulkan kelereng untuk lomba. Kelereng Andi 3 kali kelereng Budi. Kelereng Cici 15 butir lebih banyak daripada kelereng Budi. Jumlah kelereng ketiganya adalah 85 butir.
+Banyak kelereng milik Andi adalah … butir.
+A. 42
+B. 14
+C. 29
+D. 56
+Kunci: A
+
+21. [PGK] Nomor loker Tika adalah 36. Teman-temannya diminta menyebutkan bilangan yang merupakan faktor dari nomor loker tersebut.
+Pilihlah semua bilangan yang merupakan faktor dari 36!
+A. 4
+B. 8
+C. 9
+D. 12
+E. 16
+Kunci: A, C, D
+
+22. [PGK] Ibu membagi sebuah pizza menjadi beberapa potong. Ayah memakan 2/3 bagian pizza tersebut. Pecahan 2/3 dapat dituliskan dalam beberapa bentuk yang senilai.
+Pilihlah semua pecahan yang senilai dengan 2/3!
+A. 4/6
+B. 3/4
+C. 6/9
+D. 5/6
+E. 10/15
+Kunci: A, C, E
+
+23. [PGK] Dita menyusun beberapa pernyataan tentang hubungan pecahan dan bentuk desimal setelah belajar di kelas.
+Pilihlah semua pernyataan yang benar!
+A. 1/2 = 0,5
+B. 3/4 = 0,34
+C. 0,25 = 1/4
+D. 1/5 = 0,5
+E. 0,8 lebih besar daripada 3/4
+Kunci: A, C, E
+
+24. [PGK] Bu Guru menuliskan beberapa kalimat matematika di papan tulis dan meminta siswa memeriksa kebenarannya berdasarkan sifat-sifat operasi hitung.
+Pilihlah semua kalimat matematika yang benar!
+A. 15 + 28 = 28 + 15
+B. 40 − 15 = 15 − 40
+C. (8 + 7) + 3 = 8 + (7 + 3)
+D. 6 × (4 + 5) = (6 × 4) + (6 × 5)
+E. 24 ÷ 6 = 6 ÷ 24
+Kunci: A, C, D
+
+25. [PGK] Sebuah pola bilangan disusun oleh pengrajin manik-manik untuk menentukan banyak manik pada tiap untai:
+4, 7, 10, 13, 16, …
+Pilihlah semua pernyataan yang benar tentang pola tersebut!
+A. Pola tersebut bertambah 3 pada setiap suku berikutnya.
+B. Suku ke-6 adalah 19.
+C. Suku ke-10 adalah 30.
+D. Semua suku pada pola tersebut adalah bilangan genap.
+E. Selisih suku ke-7 dan suku ke-3 adalah 12.
+Kunci: A, B, E
+
+26. [JODOH] Panitia lomba literasi mencatat jumlah peserta dan hadiah dalam beberapa bilangan cacah. Jodohkan lambang bilangan berikut dengan bentuk katanya!
+- 305.040 = tiga ratus lima ribu empat puluh
+- 450.600 = empat ratus lima puluh ribu enam ratus
+- 600.405 = enam ratus ribu empat ratus lima
+
+27. [JODOH] Dalam pelajaran matematika, Pak Guru menyiapkan kartu bertuliskan pecahan dan kartu bertuliskan bentuk desimal. Siswa diminta memasangkan kartu yang bernilai sama. Jodohkan pecahan berikut dengan bentuk desimalnya!
+- 1/4 = 0,25
+- 3/5 = 0,6
+- 7/20 = 0,35
+
+28. [JODOH] Tim cerdas cermat mendapat tiga kalimat matematika dengan satu nilai yang belum diketahui (n). Setiap kalimat harus dicocokkan dengan nilai n yang benar. Jodohkan kalimat matematika berikut dengan nilai n yang sesuai!
+- 150 − n = 85 = 65
+- 8 × n = 96 = 12
+- 2 × n + 9 = 51 = 21
+
+29. [JODOH] Seorang peneliti mencatat perkembangan jumlah sel dan jumlah tabungan pada tiga barisan bilangan. Setiap barisan memiliki aturan pola yang berbeda. Jodohkan barisan bilangan berikut dengan aturan polanya!
+- 2, 6, 18, 54, … = dikalikan 3
+- 100, 93, 86, 79, … = dikurangi 7
+- 3, 7, 15, 31, … = dikalikan 2 kemudian ditambah 1
+
+30. [JODOH] Pada kegiatan pasar murah di sekolah, ada tiga situasi berbeda. Misalkan x adalah bilangan yang belum diketahui pada setiap situasi. Jodohkan situasi berikut dengan kalimat matematika yang sesuai!
+- Rina membawa uang Rp50.000, membeli 3 kg apel seharga x per kg, dan sisa uangnya Rp14.000. = 50.000 − 3 × x = 14.000
+- Aula memiliki 6 baris kursi, tiap baris x kursi, ditambah 4 kursi cadangan sehingga seluruhnya 100 kursi. = 6 × x + 4 = 100
+- Tiga kelompok masing-masing beranggota x siswa. Lima siswa tidak hadir sehingga yang hadir 28 siswa. = 3 × x − 5 = 28
